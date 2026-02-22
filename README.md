@@ -211,6 +211,7 @@ Templates help maintain a consistent tone while respecting technical audiences.
 
 - `sourcing_tools.md`  
   - GitHub search helpers, browser extensions, AI-powered sourcing tools, email finders, and enrichment platforms. [web:6][web:39][web:46][web:52]
+  - [daily.dev Recruiter](https://recruiter.daily.dev/) - Source developers where they actually hang out; search a community of 1M+ developers by skills, interests and activity.
 - `ats_and_crm.md`  
   - Notes on workflows and tagging strategies for high-volume tech hiring. [web:41][web:43][web:54]
 - `automations_examples.md`  
